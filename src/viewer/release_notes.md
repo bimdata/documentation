@@ -1,5 +1,55 @@
 # Release Notes
 
+## v2.21.0 (2026-12-08)
+
+### Feature
+
+* [New vue external option. It allows to provide your own instance of vue to the viewer.](./guide/vue-dependency.html)
+* [New ViewerCommonInterface.viewElement API](./reference/viewer_plugins.html#viewers-common-api)
+* BCF topic and annotation UX improvement (add selected objects on new topic by default, automatic add annotation on click)
+* On fragments viewer 3D, turn on AO by default
+* New multi model loader folder view
+* Offline : accept already extracted offline data
+* Plugin as button : better active style
+* IFC 2D Anchor positioning : store anchor locally for further synchronization
+* Better UX for fragments section plugin
+
+### Bugfixes
+
+* BCF snapshots and objects
+* Remove duplicated three.js instances
+* Enable model loader preview in viewer 2D
+* clear BCF warning modals once plugin closed
+* cleaner bitmap clear
+* drawing tools: multi page pdf triggers loaded model watcher twice (duplicated text and drawing on the same model)
+* fragments face measures: cleaner validate
+* viewer fragments: far plane not far enough
+
+### Dependencies
+
+* use last fragments version (fragments - 3.6.1, components - 3.6.0, components-front - 3.6.1)
+
+## v2.20.1 (2026-10-08)
+
+### Feature
+
+* Use storey plan positioning for plan over ifc 2D. This allows to synchronize a plan with both a metabuilding and an IFC 2D
+
+### Bugfixes
+
+* fix fit view for solo bitmap by removing the special behaviour for this use case (only one bitmap displayed)
+
+## v2.20.0 (2026-10-06)
+
+### Feature
+
+* Equipments (3D / Plan)
+
+### Bugfixes
+
+* ModelLoader icon crash
+* pdf-export with drawings
+
 ## v2.19.0 (2026-09-18)
 
 ### Feature

@@ -34,6 +34,11 @@ interface ModelViewerInstance extends PluginInstance {
   modelTypes?: string[];
   annotationMode: boolean;
 
+  /**
+   * Element displaying the main content of this viewer (generally the canvas).
+   */
+  viewElement: HTMLElement | null;
+
   getViewpoint(options?: any): Promise<any>;
   setViewpoint(viewpoint: any, options?: any): Promise<void>;
   startAnnotationMode(callback: Function): void;
