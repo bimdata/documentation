@@ -20,7 +20,7 @@
     "swagger-ui": "^5.33.0",
     "swagger-ui-dist": "^5.33.0",
     "vitepress": "^1.6.4",
-    "vitepress-plugin-llms": "^1.14.0"
+    "vitepress-plugin-llms": "^1.15.0"
   },
   "dependencies": {
     "shiki": "^4.4.3"
